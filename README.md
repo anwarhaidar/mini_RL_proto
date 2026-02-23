@@ -84,7 +84,6 @@ python main.py
 
 ```
 mini_RL_proto/
-├── .venv/                    # Python virtual environment
 ├── .env                      # API keys (not committed)
 ├── main.py                   # Main agent script
 ├── graph.png                 # Rendered graph diagram
