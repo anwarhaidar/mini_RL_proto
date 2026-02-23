@@ -86,9 +86,7 @@ python main.py
 mini_RL_proto/
 ├── .venv/                    # Python virtual environment
 ├── .env                      # API keys (not committed)
-├── .gitignore
 ├── main.py                   # Main agent script
-├── graph.mermaid             # LangGraph topology (Mermaid markup)
 ├── graph.png                 # Rendered graph diagram
 └── README.md
 ```
